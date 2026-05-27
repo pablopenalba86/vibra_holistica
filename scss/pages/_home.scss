@@ -1,0 +1,93 @@
+/* HERO */
+
+.hero,
+.hero-secundario {
+    background-color: #f3eef7;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1,
+.hero-secundario h1 {
+    color: $violeta;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero p,
+.hero-secundario p {
+    font-size: 18px;
+}
+
+/* SECCIONES */
+
+.servicios,
+.cursos,
+.sobre-mi {
+    background-color: $blanco;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contacto,
+.beneficios {
+    background-color: #f3eef7;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* SOBRE MI */
+
+.contenedor-sobre-mi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.texto {
+    max-width: 400px;
+}
+
+.imagen {
+    max-width: 300px;
+}
+
+.imagen img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* BOTONES CONTACTO */
+
+.acciones-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar-nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .contenedor-servicios,
+    .contenedor-cursos,
+    .contenedor-beneficios,
+    .contenedor-sobre-mi {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1,
+    .hero-secundario h1 {
+        font-size: 24px;
+    }
+}

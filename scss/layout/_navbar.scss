@@ -1,0 +1,69 @@
+/* NAVBAR */
+
+.navbar {
+    background-color: $blanco;
+}
+
+.navbar .nav-link {
+    color: $violeta;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: $celeste;
+}
+
+.navbar .nav-link.active {
+    color: $celeste !important;
+}
+
+.navbar-brand {
+    color: $violeta !important;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: $celeste !important;
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+}
+
+/* IMPORTANTE */
+/* evita el menú hamburguesa */
+
+.navbar-collapse {
+    display: flex !important;
+    justify-content: flex-end;
+}
+
+.navbar-nav {
+    flex-direction: row;
+    gap: 20px;
+}
+
+/* =================================
+   FIX NAVBAR SIN HAMBURGUESA
+================================= */
+
+.navbar-collapse {
+    display: flex !important;
+    justify-content: flex-end;
+    flex-grow: 1;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-left: auto;
+}
+
+/* evita comportamiento collapse */
+
+.collapse:not(.show) {
+    display: flex !important;
+}

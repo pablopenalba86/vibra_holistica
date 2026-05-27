@@ -1,0 +1,348 @@
+@charset "UTF-8";
+/* VARIABLES GLOBALES */
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf7f5;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #ffffff;
+}
+
+.navbar .nav-link {
+  color: #a66bbf;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #7ec8e3;
+}
+
+.navbar .nav-link.active {
+  color: #7ec8e3 !important;
+}
+
+.navbar-brand {
+  color: #a66bbf !important;
+  font-weight: bold;
+}
+
+.navbar-brand:hover {
+  color: #7ec8e3 !important;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+}
+
+/* IMPORTANTE */
+/* evita el menú hamburguesa */
+.navbar-collapse {
+  display: flex !important;
+  justify-content: flex-end;
+}
+
+.navbar-nav {
+  flex-direction: row;
+  gap: 20px;
+}
+
+/* =================================
+   FIX NAVBAR SIN HAMBURGUESA
+================================= */
+.navbar-collapse {
+  display: flex !important;
+  justify-content: flex-end;
+  flex-grow: 1;
+}
+
+.navbar-nav {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-left: auto;
+}
+
+/* evita comportamiento collapse */
+.collapse:not(.show) {
+  display: flex !important;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f3eef7;
+  font-weight: bold;
+}
+
+.footer a {
+  color: #a66bbf;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.footer a:hover {
+  color: #7ec8e3;
+}
+
+/* BOTONES */
+.btn-agendar,
+.btn-reservar,
+button {
+  background-color: #a66bbf;
+  color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.btn-agendar:hover,
+.btn-reservar:hover,
+button:hover {
+  background-color: #7ec8e3;
+  color: #ffffff;
+}
+
+/* TARJETAS SERVICIOS */
+.contenedor-servicios {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.servicio {
+  background-color: #ffffff;
+  padding: 20px;
+  width: 250px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.servicio:hover {
+  transform: scale(1.05);
+}
+
+.servicio img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.servicio h3 {
+  color: #a66bbf;
+  margin-bottom: 10px;
+}
+
+/* TARJETAS CURSOS */
+.contenedor-cursos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.curso {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.curso:hover {
+  transform: scale(1.05);
+}
+
+.curso img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.curso h3 {
+  color: #a66bbf;
+  margin-bottom: 15px;
+}
+
+/* BENEFICIOS */
+.contenedor-beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.beneficio {
+  background-color: #ffffff;
+  padding: 30px;
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.beneficio:hover {
+  transform: translateY(-5px);
+}
+
+.beneficio h3 {
+  color: #a66bbf;
+  margin-bottom: 15px;
+}
+
+/* HERO */
+.hero,
+.hero-secundario {
+  background-color: #f3eef7;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1,
+.hero-secundario h1 {
+  color: #a66bbf;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.hero p,
+.hero-secundario p {
+  font-size: 18px;
+}
+
+/* SECCIONES */
+.servicios,
+.cursos,
+.sobre-mi {
+  background-color: #ffffff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contacto,
+.beneficios {
+  background-color: #f3eef7;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* SOBRE MI */
+.contenedor-sobre-mi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.texto {
+  max-width: 400px;
+}
+
+.imagen {
+  max-width: 300px;
+}
+
+.imagen img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* BOTONES CONTACTO */
+.acciones-contacto {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .contenedor-servicios,
+  .contenedor-cursos,
+  .contenedor-beneficios,
+  .contenedor-sobre-mi {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero h1,
+  .hero-secundario h1 {
+    font-size: 24px;
+  }
+}
+/* FORMULARIO CONTACTO */
+.formulario-contacto {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.formulario-contacto h2 {
+  color: #a66bbf;
+  margin-bottom: 40px;
+}
+
+.formulario {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.campo label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #a66bbf;
+  box-shadow: 0 0 8px rgba(166, 107, 191, 0.3);
+}
+
+/*# sourceMappingURL=style.css.map */

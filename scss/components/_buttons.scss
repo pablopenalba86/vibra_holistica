@@ -1,0 +1,23 @@
+/* BOTONES */
+
+.btn-agendar,
+.btn-reservar,
+button {
+    background-color: $violeta;
+    color: $blanco;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.btn-agendar:hover,
+.btn-reservar:hover,
+button:hover {
+    background-color: $celeste;
+    color: $blanco;
+}
